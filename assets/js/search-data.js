@@ -455,8 +455,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+            },},{id: "news-my-previous-lab-in-the-philippines-was-awarded-at-the-seoul-international-invention-fair-2026-last-2-5-december-2026-for-our-rapid-onsite-detection-system-for-african-swine-fever-virus-link-https-www-kipa-org-siif-en",
+          title: 'My previous lab in the Philippines was awarded at the Seoul International Invention...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
