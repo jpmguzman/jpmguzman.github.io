@@ -23,12 +23,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/news/index.html";
           },
-        },{id: "nav-teaching",
-          title: "teaching",
+        },{id: "nav-resources",
+          title: "resources",
           description: "Course materials, schedules, and resources for classes taught.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/teaching/";
+            window.location.href = "/resources/";
           },
         },{id: "dropdown-awards",
               title: "awards",
