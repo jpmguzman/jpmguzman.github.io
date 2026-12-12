@@ -6,12 +6,12 @@ subtitle: PhD in Applied Marine Biosciences
 
 profile:
   align: right
-  image: IMG_3567_cr.jpg
+  image: jpmg_tll.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Environment and Biotechnology Division</p>
-    <p>Industrial Technology Development Institute, Department of Science and Technology</p>
-    <p>Philippines</p>
+    <p>Precision Aquaculture Department</p>
+    <p>Temasek Life Sciences Laboratory</p>
+    <p>National University of Singapore</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
