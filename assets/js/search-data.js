@@ -458,9 +458,9 @@ ninja.data = [{
             },},{id: "news-my-previous-lab-in-the-philippines-was-awarded-at-the-seoul-international-invention-fair-2026-last-2-5-december-2026-for-our-rapid-onsite-detection-system-for-african-swine-fever-virus-link-https-www-kipa-org-siif-en",
           title: 'My previous lab in the Philippines was awarded at the Seoul International Invention...',
           description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
+          section: "News",},{id: "projects-aquapolis-programme",
+          title: 'AquaPolis Programme',
+          description: "Singapore",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-project-2",
